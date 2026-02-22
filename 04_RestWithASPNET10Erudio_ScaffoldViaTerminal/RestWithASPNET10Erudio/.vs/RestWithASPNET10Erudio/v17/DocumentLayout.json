@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Sistemas\\rest-with-asp-net-erudio\\04_RestWithASPNET10Erudio_ScaffoldViaTerminal\\RestWithASPNET10Erudio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E14968EC-48D1-46FB-87A4-BDE9CAFE1006}|RestWithASPNET10Erudio\\RestWithASPNET10Erudio.csproj|c:\\sistemas\\rest-with-asp-net-erudio\\04_restwithaspnet10erudio_scaffoldviaterminal\\restwithaspnet10erudio\\restwithaspnet10erudio\\restwithaspnet10erudio.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{E14968EC-48D1-46FB-87A4-BDE9CAFE1006}|RestWithASPNET10Erudio\\RestWithASPNET10Erudio.csproj|solutionrelative:restwithaspnet10erudio\\restwithaspnet10erudio.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E14968EC-48D1-46FB-87A4-BDE9CAFE1006}|RestWithASPNET10Erudio\\RestWithASPNET10Erudio.csproj|c:\\sistemas\\rest-with-asp-net-erudio\\04_restwithaspnet10erudio_scaffoldviaterminal\\restwithaspnet10erudio\\restwithaspnet10erudio\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E14968EC-48D1-46FB-87A4-BDE9CAFE1006}|RestWithASPNET10Erudio\\RestWithASPNET10Erudio.csproj|solutionrelative:restwithaspnet10erudio\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:618693198:0:{13143d73-808b-4a2f-bebb-ccbe9c93fe37}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{80454082-9ab8-47d4-af23-82bf6739e2a9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{80454082-9ab8-47d4-af23-82bf6739e2a9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Sistemas\\rest-with-asp-net-erudio\\04_RestWithASPNET10Erudio_ScaffoldViaTerminal\\RestWithASPNET10Erudio\\RestWithASPNET10Erudio\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "RestWithASPNET10Erudio\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Sistemas\\rest-with-asp-net-erudio\\04_RestWithASPNET10Erudio_ScaffoldViaTerminal\\RestWithASPNET10Erudio\\RestWithASPNET10Erudio\\Properties\\launchSettings.json",
+              "RelativeToolTip": "RestWithASPNET10Erudio\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-22T19:26:20.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RestWithASPNET10Erudio.http",
+              "DocumentMoniker": "C:\\Sistemas\\rest-with-asp-net-erudio\\04_RestWithASPNET10Erudio_ScaffoldViaTerminal\\RestWithASPNET10Erudio\\RestWithASPNET10Erudio\\RestWithASPNET10Erudio.http",
+              "RelativeDocumentMoniker": "RestWithASPNET10Erudio\\RestWithASPNET10Erudio.http",
+              "ToolTip": "C:\\Sistemas\\rest-with-asp-net-erudio\\04_RestWithASPNET10Erudio_ScaffoldViaTerminal\\RestWithASPNET10Erudio\\RestWithASPNET10Erudio\\RestWithASPNET10Erudio.http",
+              "RelativeToolTip": "RestWithASPNET10Erudio\\RestWithASPNET10Erudio.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-22T19:26:06.069Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
